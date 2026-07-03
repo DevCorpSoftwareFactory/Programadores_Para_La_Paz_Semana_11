@@ -1,0 +1,63 @@
+╔═══════════════════════════════════════════════════════════════╗
+║           RESPUESTAS - TAREA SEMANA 11                        ║
+║           Programadores Por La Paz                            ║
+║           Base de Datos, Autenticación, Interfaz              ║
+╚═══════════════════════════════════════════════════════════════╝
+
+┌───────────────────────────────────────────────────────────────┐
+│  PREGUNTA 1                                                   │
+│  ¿Qué es una base de datos en una aplicación?                 │
+├───────────────────────────────────────────────────────────────┤
+│  A. Un programa para editar texto                             │
+│  B. Un sistema que permite almacenar y consultar              │
+│     información estructurada                                  │
+│  C. Un servidor web                                           │
+│  D. Un navegador                                              │
+├───────────────────────────────────────────────────────────────┤
+│  ✔ RESPUESTA: B                                               │
+└───────────────────────────────────────────────────────────────┘
+
+┌───────────────────────────────────────────────────────────────┐
+│  PREGUNTA 2                                                   │
+│  ¿Qué significa CRUD en programación?                         │
+├───────────────────────────────────────────────────────────────┤
+│  A. Crear, leer, actualizar y eliminar datos                  │
+│  B. Copiar archivos del sistema                               │
+│  C. Ejecutar comandos de terminal                             │
+│  D. Crear servidores                                          │
+├───────────────────────────────────────────────────────────────┤
+│  ✔ RESPUESTA: A                                               │
+└───────────────────────────────────────────────────────────────┘
+
+┌───────────────────────────────────────────────────────────────┐
+│  PREGUNTA 3                                                   │
+│  ¿Qué permite la autenticación de usuarios?                   │
+├───────────────────────────────────────────────────────────────┤
+│  A. Que cualquier persona acceda sin control                  │
+│  B. Identificar usuarios y controlar quién puede acceder      │
+│     a ciertas funciones                                       │
+│  C. Crear archivos del sistema                                │
+│  D. Instalar software                                         │
+├───────────────────────────────────────────────────────────────┤
+│  ✔ RESPUESTA: B                                               │
+└───────────────────────────────────────────────────────────────┘
+
+┌───────────────────────────────────────────────────────────────┐
+│  PREGUNTA 4                                                   │
+│  ¿Por qué es importante proteger datos sensibles?             │
+├───────────────────────────────────────────────────────────────┤
+│  A. Para que cualquier persona pueda verlos                   │
+│  B. Para evitar riesgos de privacidad o uso indebido          │
+│     de la información                                         │
+│  C. Para mejorar el diseño visual                             │
+│  D. Para instalar aplicaciones                                │
+├───────────────────────────────────────────────────────────────┤
+│  ✔ RESPUESTA: B                                               │
+└───────────────────────────────────────────────────────────────┘
+
+═════════════════════════════════════════════════════════════════
+  Estudiante: Devin Polanco Romero
+  Programa: Programadores Por La Paz
+  Universidad de Cartagena
+  Semana 11 - Julio 2026
+═════════════════════════════════════════════════════════════════

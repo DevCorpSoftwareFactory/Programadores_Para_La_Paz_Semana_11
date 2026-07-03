@@ -1,0 +1,77 @@
+╔═══════════════════════════════════════════════════════════════╗
+║           INTERFAZ BÁSICA - TAREA SEMANA 11                   ║
+║           Programadores Por La Paz                            ║
+║           Base de Datos, Autenticación, Interfaz              ║
+╚═══════════════════════════════════════════════════════════════╝
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🎨 DISEÑO DE LA INTERFAZ
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+La interfaz de la plataforma comunitaria incluye los siguientes
+elementos:
+
+1. FORMULARIO PARA CREAR UNA CAUSA
+   → Campo: Título de la causa
+   → Campo: Descripción de la causa
+   → Campo: Fecha (automática o seleccionable)
+   → Botón: "Crear Causa"
+
+2. LISTA DE CAUSAS DISPONIBLES
+   → Se muestra cada causa con su título y descripción
+   → Se muestra el contador de apoyos de cada causa
+   → Se muestra la fecha de creación
+
+3. BOTÓN DE APOYO
+   → Cada causa tiene un botón "Apoyar"
+   → Al hacer clic, se registra el apoyo del usuario
+   → El contador de apoyos se actualiza automáticamente
+
+4. CONTADOR DE APOYOS
+   → Muestra cuántas personas han apoyado cada causa
+   → Se actualiza en tiempo real cuando se registra un apoyo
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+📋 ESTRUCTURA VISUAL
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+┌─────────────────────────────────────────────────────────────┐
+│                    PLATAFORMA COMUNITARIA                   │
+├─────────────────────────────────────────────────────────────┤
+│                                                             │
+│  [Crear Nueva Causa]                                       │
+│  ┌─────────────────────────────────────────────────────┐   │
+│  │ Título: [________________________]                  │   │
+│  │ Descripción: [________________________]             │   │
+│  │ [Crear Causa]                                       │   │
+│  └─────────────────────────────────────────────────────┘   │
+│                                                             │
+│  Causas Disponibles:                                       │
+│  ┌─────────────────────────────────────────────────────┐   │
+│  │ 📋 Mejorar el alumbrado del barrio                  │   │
+│  │    Descripción: Se necesita reparar las lámparas... │   │
+│  │    ❤️ 12 apoyos  [Apoyar]                           │   │
+│  ├─────────────────────────────────────────────────────┤   │
+│  │ 📋 Crear espacio comunitario                        │   │
+│  │    Descripción: Proponemos crear un espacio...      │   │
+│  │    ❤️ 8 apoyos   [Apoyar]                           │   │
+│  └─────────────────────────────────────────────────────┘   │
+│                                                             │
+└─────────────────────────────────────────────────────────────┘
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+💡 CONSIDERACIONES DE DISEÑO
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  ✓ La interfaz debe ser clara y sencilla
+  ✓ No debe mostrar información privada de los usuarios
+  ✓ Los botones deben ser fácilmente identificables
+  ✓ El contador de apoyos debe ser visible
+  ✓ La navegación debe ser intuitiva para todos
+
+═════════════════════════════════════════════════════════════════
+  Estudiante: Devin Polanco Romero
+  Programa: Programadores Por La Paz
+  Universidad de Cartagena
+  Semana 11 - Julio 2026
+═════════════════════════════════════════════════════════════════

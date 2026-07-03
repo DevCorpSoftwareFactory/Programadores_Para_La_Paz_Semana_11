@@ -1,0 +1,59 @@
+╔═══════════════════════════════════════════════════════════════╗
+║           MODELO DE DATOS - TAREA SEMANA 11                   ║
+║           Programadores Por La Paz                            ║
+║           Base de Datos, Autenticación, Interfaz              ║
+╚═══════════════════════════════════════════════════════════════╝
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+📊 ENTIDAD 1: CAUSA
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Nombre: Causa
+
+Campos principales:
+  → id          : Identificador único de la causa (entero)
+  → titulo      : Nombre o título de la causa (texto)
+  → descripcion : Detalle de lo que se busca resolver (texto)
+  → fecha       : Fecha de creación de la causa (fecha)
+
+Propósito:
+  Guardar las causas comunitarias que serán visibles en la
+  plataforma. Cada causa representa una necesidad, solicitud o
+  proyecto que la comunidad desea impulsar o dar a conocer.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+📊 ENTIDAD 2: APOYO
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Nombre: Apoyo
+
+Campos principales:
+  → id          : Identificador único del apoyo (entero)
+  → causa_id    : Referencia a la causa apoyada (entero)
+  → usuario     : Nombre del usuario que apoya (texto)
+  → fecha       : Fecha en que se registró el apoyo (fecha)
+
+Propósito:
+  Registrar los apoyos que recibe cada causa para hacer
+  seguimiento a la participación ciudadana. Permite saber
+  cuántas personas han apoyado una causa y cuándo se
+  registraron los apoyos.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+💡 RELACIÓN ENTRE ENTIDADES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Una Causa puede recibir múltiples Apoyos.
+  Un Apoyo pertenece a una sola Causa.
+  La relación es: Causa (1) ──── (N) Apoyo
+
+  Ejemplo:
+    Causa: "Mejorar el alumbrado del barrio"
+    Apoyos: Juan, María, Carlos, Ana (4 apoyos registrados)
+
+═════════════════════════════════════════════════════════════════
+  Estudiante: Devin Polanco Romero
+  Programa: Programadores Por La Paz
+  Universidad de Cartagena
+  Semana 11 - Julio 2026
+═════════════════════════════════════════════════════════════════

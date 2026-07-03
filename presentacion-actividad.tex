@@ -1,0 +1,212 @@
+\documentclass[12pt,a4paper]{article}
+
+% Paquetes
+\usepackage[utf8]{inputenc}
+\usepackage[spanish]{babel}
+\usepackage{geometry}
+\geometry{margin=2.5cm}
+\usepackage{hyperref}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{booktabs}
+\usepackage{array}
+
+% Colores personalizados
+\definecolor{azulgit}{RGB}{24,80,50}
+\definecolor{grisclaro}{RGB}{245,245,245}
+
+% Configuración de hipervínculos
+\hypersetup{
+    colorlinks=true,
+    linkcolor=azulgit,
+    urlcolor=azulgit,
+    citecolor=azulgit
+}
+
+% Encabezado y pie de página
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\textcolor{azulgit}{\small Programadores Por La Paz}}
+\fancyhead[R]{\textcolor{azulgit}{\small Semana 11}}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+
+% Títulos
+\titleformat{\section}
+  {\normalfont\Large\bfseries\color{azulgit}}
+  {\thesection}{1em}{}
+\titleformat{\subsection}
+  {\normalfont\large\bfseries\color{azulgit!80!black}}
+  {\thesubsection}{1em}{}
+
+\begin{document}
+
+% Título
+\begin{titlepage}
+    \centering
+    \vspace*{2cm}
+    
+    {\Huge\bfseries\textcolor{azulgit}{DOCUMENTO DE PRESENTACIÓN}\\[0.5cm]}
+    {\Large\textcolor{azulgit!70!black}{Tarea Semana 11}}\\[1cm]
+    
+    \vspace{1cm}
+    
+    {\Large Base de Datos, Autenticación, Interfaz y Trazabilidad}\\[2cm]
+    
+    \vspace{2cm}
+    
+    {\large\textbf{Programa:}}\\
+    {\large Programadores Por La Paz}\\[1.5cm]
+    
+    {\large\textbf{Universidad de Cartagena}}\\[2cm]
+    
+    \vfill
+    
+    {\large\textbf{Estudiante:}}\\
+    {\Large Devin Polanco Romero}\\[1cm]
+    
+    {\large Julio 2026}
+    
+\end{titlepage}
+
+% Índice
+\tableofcontents
+\newpage
+
+% Contenido principal
+\section{Información General}
+
+\begin{table}[h]
+\centering
+\begin{tabular}{|>{\bfseries}l|l|}
+\hline
+\textbf{Campo} & \textbf{Detalle} \\
+\hline
+Estudiante & Devin Polanco Romero \\
+\hline
+Programa & Programadores Por La Paz \\
+\hline
+Institución & Universidad de Cartagena \\
+\hline
+Actividad & Tarea Semana 11 \\
+\hline
+Tema & Base de Datos, Autenticación, Interfaz y Trazabilidad \\
+\hline
+Fecha & Julio 2026 \\
+\hline
+\end{tabular}
+\caption{Información de la actividad}
+\end{table}
+
+\section{Enlace del Repositorio}
+
+El desarrollo de la actividad fue publicado en el siguiente repositorio de GitHub:
+
+\vspace{0.5cm}
+
+\begin{center}
+\large
+\url{https://github.com/DevCorpSoftwareFactory/Programadores_Para_La_Paz_Semana_11}
+\end{center}
+
+\vspace{0.5cm}
+
+\noindent La carpeta \texttt{semana11} contiene todos los archivos solicitados para la entrega de la actividad.
+
+\section{Objetivo de la Semana}
+
+Comprender cómo integrar \textbf{base de datos}, \textbf{autenticación de usuarios}, \textbf{interfaz básica} y \textbf{automatización} dentro de una aplicación Node.js.
+
+\section{Desarrollo de la Actividad}
+
+\subsection{Preguntas de Selección Múltiple}
+
+Se respondieron cuatro preguntas sobre bases de datos y autenticación:
+
+\begin{enumerate}[label=\textbf{\arabic*.}]
+    \item \textbf{¿Qué es una base de datos?} \\
+    Respuesta: Un sistema que permite almacenar y consultar información estructurada.
+    
+    \item \textbf{¿Qué significa CRUD?} \\
+    Respuesta: Crear, leer, actualizar y eliminar datos.
+    
+    \item \textbf{¿Qué permite la autenticación?} \\
+    Respuesta: Identificar usuarios y controlar quién puede acceder a ciertas funciones.
+    
+    \item \textbf{¿Por qué proteger datos sensibles?} \\
+    Respuesta: Para evitar riesgos de privacidad o uso indebido de la información.
+\end{enumerate}
+
+\subsection{Modelo de Datos Comunitario}
+
+Se diseñó un modelo con dos entidades principales:
+
+\begin{description}
+    \item[Causa] Entidad que almacena las causas comunitarias con id, título, descripción y fecha.
+    \item[Apoyo] Entidad que registra los apoyos de cada usuario a una causa específica.
+\end{description}
+
+\subsection{Autenticación y Control de Acceso}
+
+Se explicó la importancia del login, las rutas protegidas y la información que no debe exponerse públicamente.
+
+\subsection{Interfaz Básica}
+
+Se diseñó una interfaz con formulario de creación, botón de apoyo, contador y lista de causas.
+
+\subsection{Reflexión}
+
+Se desarrolló una reflexión sobre la importancia de la protección de información en plataformas ciudadanas:
+
+\begin{itemize}
+    \item La base de datos organiza la información comunitaria
+    \item La autenticación protege el acceso a funciones críticas
+    \item La privacidad es una responsabilidad ética
+    \item La trazabilidad genera confianza y transparencia
+\end{itemize}
+
+\section{Archivos Entregados}
+
+La carpeta \texttt{semana11} contiene los siguientes archivos:
+
+\begin{table}[h]
+\centering
+\begin{tabular}{|l|l|}
+\hline
+\textbf{Archivo} & \textbf{Contenido} \\
+\hline
+preguntas-semana11.txt & Respuestas de selección múltiple \\
+\hline
+modelo-datos.txt & Modelo de datos comunitario \\
+\hline
+autenticacion.txt & Explicación de login y control \\
+\hline
+interfaz.txt & Diseño de interfaz básica \\
+\hline
+reflexion-semana11.txt & Reflexión sobre participación \\
+\hline
+\end{tabular}
+\caption{Archivos de la actividad}
+\end{table}
+
+\section{Conclusiones}
+
+\begin{itemize}
+    \item Se comprendió el diseño de modelos de datos para plataformas comunitarias.
+    \item Se explicó la importancia de la autenticación y el control de acceso.
+    \item Se diseñó una interfaz básica para la interacción con los usuarios.
+    \item Se reconoció la responsabilidad de proteger la información de la comunidad.
+\end{itemize}
+
+\section{Referencias}
+
+\begin{itemize}
+    \item Documentación SQLite: \url{https://www.sqlite.org/docs.html}
+    \item Express Session: \url{https://www.npmjs.com/package/express-session}
+    \item Operaciones CRUD: \url{https://restfulapi.net/http-methods/}
+\end{itemize}
+
+\end{document}

@@ -1,0 +1,73 @@
+╔═══════════════════════════════════════════════════════════════╗
+║           AUTENTICACIÓN - TAREA SEMANA 11                     ║
+║           Programadores Por La Paz                            ║
+║           Base de Datos, Autenticación, Interfaz              ║
+╚═══════════════════════════════════════════════════════════════╝
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🔐 QUÉ ES EL LOGIN EN UNA APLICACIÓN
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+El login es el proceso mediante el cual un usuario proporciona
+sus credenciales (generalmente correo electrónico y contraseña)
+para identificarse ante la aplicación. Una vez autenticado, el
+sistema reconoce al usuario y le permite acceder a funciones y
+rutas que están protegidas.
+
+Sin autenticación, cualquier persona podría acceder a toda la
+información y realizar cualquier acción, lo cual generaría
+riesgos de privacidad, manipulación de datos y pérdida de
+confianza en la plataforma.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🔐 POR QUÉ ALGUNAS RUTAS DEBEN ESTAR PROTEGIDAS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Algunas rutas de una aplicación contienen información privada,
+registros internos o acciones que no deberían estar disponibles
+para cualquier persona. Por ejemplo:
+
+  → Rutas que muestran datos personales de usuarios
+  → Rutas que permiten modificar o eliminar registros
+  → Rutas que acceden a reportes internos o configuraciones
+  → Rutas que gestionan pagos, pagos o transacciones
+
+Si estas rutas no están protegidas, cualquier usuario podría
+acceder a información que no le corresponde o realizar cambios
+no autorizados.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🔐 QUÉ INFORMACIÓN NO DEBERÍA EXPOSENERSE PÚBLICAMENTE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+La siguiente información NUNCA debería ser visible o accesible
+públicamente:
+
+  ✗ Contraseñas o hashes de contraseñas
+  ✗ Documentos de identidad (cédulas, pasaportes)
+  ✗ Números de teléfono
+  ✗ Direcciones de residencia
+  ✗ Correos electrónicos (en algunos contextos)
+  ✗ Tokens de autenticación o claves de API
+  ✗ Datos bancarios o de pago
+  ✗ Información médica o de salud
+
+Proteger esta información es una responsabilidad técnica y
+ética de quienes diseñan y administran plataformas digitales.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+💡 BUENAS PRÁCTICAS DE AUTENTICACIÓN
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  ✓ Usar contraseñas fuertes y encriptadas
+  ✓ Implementar cierre de sesión automático
+  ✓ Limitar intentos de acceso fallidos
+  ✓ Usar HTTPS para proteger datos en tránsito
+  ✓ Registrar accesos para auditoría
+
+═════════════════════════════════════════════════════════════════
+  Estudiante: Devin Polanco Romero
+  Programa: Programadores Por La Paz
+  Universidad de Cartagena
+  Semana 11 - Julio 2026
+═════════════════════════════════════════════════════════════════

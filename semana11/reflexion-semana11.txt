@@ -1,0 +1,54 @@
+╔═══════════════════════════════════════════════════════════════╗
+║           REFLEXIÓN - TAREA SEMANA 11                         ║
+║           Programadores Por La Paz                            ║
+║           Base de Datos, Autenticación, Interfaz              ║
+╚═══════════════════════════════════════════════════════════════╝
+
+┌───────────────────────────────────────────────────────────────┐
+│  PREGUNTA:                                                    │
+│  ¿Por qué una plataforma tecnológica que promueve             │
+│  participación ciudadana debe tener base de datos,            │
+│  autenticación de usuarios y protección de información?       │
+└───────────────────────────────────────────────────────────────┘
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+📝 MI REFLEXIÓN
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Una plataforma que promueve la participación ciudadana debe
+contar con una base de datos porque necesita almacenar
+información de forma permanente y organizada, como solicitudes,
+reportes, apoyos y seguimientos. Sin una base de datos, esta
+información se perdería al cerrar el navegador y no podría
+consultarse ni analizarse con posterioridad.
+
+La autenticación de usuarios es igualmente importante porque
+garantiza que solo las personas autorizadas puedan realizar
+acciones críticas como crear reportes, modificar registros o
+acceder a información sensible. Sin autenticación, cualquier
+persona podría manipular los datos o exponer la información de
+la comunidad.
+
+La protección de información es una responsabilidad ética porque
+las plataformas comunitarias manejan datos personales de los
+ciudadanos. Si estos datos no se protegen adecuadamente, se
+exponen a robos, uso indebido o suplantación de identidad,
+comprometiendo la confianza de los usuarios y la continuidad
+del proyecto.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+💡 PUNTOS CLAVE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  ✓ La base de datos organiza y preserva la información
+  ✓ La autenticación controla el acceso a funciones críticas
+  ✓ La protección de datos es una responsabilidad ética
+  ✓ La trazabilidad genera confianza y transparencia
+  ✓ La tecnología debe estar al servicio de la comunidad
+
+═════════════════════════════════════════════════════════════════
+  Estudiante: Devin Polanco Romero
+  Programa: Programadores Por La Paz
+  Universidad de Cartagena
+  Semana 11 - Julio 2026
+═════════════════════════════════════════════════════════════════
